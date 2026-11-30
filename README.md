@@ -1,5 +1,22 @@
 # OSTF — Open Song Timeline Format
 
+> [!IMPORTANT]
+> **The current OSTF specification and SDK documentation have moved.**
+>
+> The [official Open Song Timeline Format repository](https://github.com/yoh-nak/Open-Song-Timeline-Format) is the permanent home for OSTF 6.0 and later. The specification, schemas, SDKs, developer documentation, and examples will continue to be maintained together in that repository. Future specification and SDK releases will also be published there.
+>
+> - [Find the current OSTF specification](https://github.com/yoh-nak/Open-Song-Timeline-Format#specification-and-demo-songs)
+> - [Explore the OSTF SDK and developer documentation](https://github.com/yoh-nak/Open-Song-Timeline-Format#specification-and-developer-resources)
+> - [Browse official specification and SDK releases](https://github.com/yoh-nak/Open-Song-Timeline-Format/releases)
+>
+> This page remains available as a historical reference for **OSTF 3.4.0**, including its bilingual specification, manuals, schemas, examples, and demo songs.
+
+## ☕ Support OSTF on Buy Me a Coffee
+
+**[Buy me a coffee to support OSTF development](https://buymeacoffee.com/yohsukenak)**
+
+If you use OSTF to share song timelines or build composition and editing tools, consider supporting its independent development. Your contribution helps fund ongoing work on the open specification, SDKs, illustrated guides, and runnable examples.
+
 ## Version 3.4.0 · Official specification release
 
 **A structured, open song-timeline format with native Core metadata and editing relationships.**
@@ -70,6 +87,6 @@ CC, Pitch Bend, Aftertouch, MPE, audio clips, continuous tempo curves, plug-in s
 
 ### Publishing and license
 
-Suggested repository: `Open-Song-Timeline-Format-3.4`. Release tag: `v3.4.0`. See the [publishing guide](docs/GITHUB_PUBLISHING.ja.md). This package is ready to upload; generating it did not publish a remote repository or release.
+Suggested repository for this historical 3.4 package: `Open-Song-Timeline-Format-3.4`. Release tag: `v3.4.0`. See the [publishing guide](docs/GITHUB_PUBLISHING.ja.md). This package is ready to upload; generating it did not publish a remote repository or release.
 
 Specification, schemas, documentation and synthetic examples retain the supplied project's CC BY 4.0 terms; helper programs retain MIT terms. Separately supplied musical demos retain their original applicable rights and are not relicensed by conversion. See [LICENSE](LICENSE.md).
